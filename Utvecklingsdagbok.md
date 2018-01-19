@@ -7,4 +7,4 @@ Welcome to the Hemsida-Projekt-1 wiki!
 ## Vad har jag lärt mig/vad var svårt
 * Jag har lärt mig använda GitHub
 ## Vad ska du göra nästa gång?
-*Fortsätta utveckla hemsidan och anpassa den till mobil och dator
+* Fortsätta utveckla hemsidan och anpassa den till mobil och dator
