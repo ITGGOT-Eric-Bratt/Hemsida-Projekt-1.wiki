@@ -8,6 +8,7 @@ Welcome to the Hemsida-Projekt-1 wiki!
 * Jag har lärt mig använda GitHub
 ## Vad ska du göra nästa gång?
 * Fortsätta utveckla hemsidan och anpassa den till mobil och dator
+
 #2018-01-26
 ## Vad har jag gjort idag?
 * Jag har påbörjat konstruera sidan efter stilguiden och kommit fram med en layout
