@@ -16,3 +16,11 @@ Welcome to the Hemsida-Projekt-1 wiki!
 * Jag hade stora svårigheter med att få allting att hamna på rätt plats men lyckades någorlunda tillslut.
 ## Vad ska du göra nästa gång?
 * Fortsätta utveckla hemsidan och anpassa den till mobil och dator
+
+#2018-02-02
+## Vad har jag gjort idag?
+* jag har utvecklat sidan och påbörjat göra sidor för de olika resmålen
+## Vad har jag lärt mig/vad var svårt
+* Jag har lärt mig använda javascript för att göra on click menyer, har dessutom haft svårgheter att photoshopa bilder eftersom det inte är min starka sida
+## Vad ska du göra nästa gång?
+* Fortsätta utveckla hemsidan och photoshoppa bilder, samt att utveckla de följande sidorna för resorna och bokningssidan
