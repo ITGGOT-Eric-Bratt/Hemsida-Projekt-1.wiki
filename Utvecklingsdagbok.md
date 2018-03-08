@@ -33,7 +33,7 @@ Welcome to the Hemsida-Projekt-1 wiki!
 ## Vad ska du göra nästa gång?
 * Fortsätta utveckla hemsidan och implementera javascript i dropdown menyn
 
-#2018-03-02
+#2018-03-08
 ## Vad har jag gjort idag?
 * färdigställt sidan för mobiler och implementerat js
 ## Vad har jag lärt mig/vad var svårt
