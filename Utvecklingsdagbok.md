@@ -32,3 +32,11 @@ Welcome to the Hemsida-Projekt-1 wiki!
 * Jag har lärt mig konfigurera knappar och förfina hemsidan
 ## Vad ska du göra nästa gång?
 * Fortsätta utveckla hemsidan och implementera javascript i dropdown menyn
+
+#2018-03-02
+## Vad har jag gjort idag?
+* färdigställt sidan för mobiler och implementerat js
+## Vad har jag lärt mig/vad var svårt
+* Det svåra var att få allting att falla på rätt plats, jobbigt med margins osv
+## Vad ska du göra nästa gång?
+* Projektet är slut
